@@ -1,0 +1,6 @@
+# Optional — only used if you connect this repo to Netlify via Git.
+# If you use the drag-and-drop "Netlify Drop" method instead, you can ignore
+# this file entirely.
+[build]
+  command = "npm run build"
+  publish = "dist"

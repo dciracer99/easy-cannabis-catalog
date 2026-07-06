@@ -1,0 +1,66 @@
+[
+  {
+    "id": "golden-hour-gardens",
+    "name": "Golden Hour Gardens",
+    "tagline": "Sun-grown craft flower",
+    "description": "DEMO BRAND — replace with your own. A fictional sun-grown flower brand showing how a brand entry works: tagline, description, categories, logo, hero, and sell sheets.",
+    "categories": ["Flower", "Pre-Rolls"],
+    "logo": "/images/brands/golden-hour-gardens-logo.png",
+    "hero": "/images/brands/golden-hour-gardens-hero.jpg",
+    "sellSheets": [
+      { "label": "Line Sheet (PDF)", "url": "/media/golden-hour-gardens-line-sheet.pdf" }
+    ]
+  },
+  {
+    "id": "featherweight-vapes",
+    "name": "Featherweight Vapes",
+    "tagline": "Light hardware, heavy flavor",
+    "description": "DEMO BRAND — replace with your own. A fictional vape house demonstrating cartridge and all-in-one product lines with per-strain variant lists.",
+    "categories": ["Vapes"],
+    "logo": "/images/brands/featherweight-vapes-logo.png",
+    "logoBg": "dark",
+    "hero": "/images/brands/featherweight-vapes-hero.jpg",
+    "sellSheets": []
+  },
+  {
+    "id": "honeybee-edibles",
+    "name": "Honeybee Edibles",
+    "tagline": "Small-batch infused sweets",
+    "description": "DEMO BRAND — replace with your own. A fictional edibles kitchen demonstrating gummies and baked goods with dosage fields and compliance notes.",
+    "categories": ["Edibles"],
+    "logo": "/images/brands/honeybee-edibles-logo.png",
+    "hero": "/images/brands/honeybee-edibles-hero.jpg",
+    "sellSheets": []
+  },
+  {
+    "id": "north-fork-extracts",
+    "name": "North Fork Extracts",
+    "tagline": "Solventless, single-source",
+    "description": "DEMO BRAND — replace with your own. A fictional concentrate lab demonstrating rosin and badder lines for the dab shelf.",
+    "categories": ["Concentrates"],
+    "logo": "/images/brands/north-fork-extracts-logo.png",
+    "hero": "/images/brands/north-fork-extracts-hero.jpg",
+    "sellSheets": []
+  },
+  {
+    "id": "neon-desert",
+    "name": "Neon Desert",
+    "tagline": "Bold pre-rolls, loud packs",
+    "description": "DEMO BRAND — replace with your own. A fictional pre-roll brand demonstrating infused singles and multi-packs.",
+    "categories": ["Pre-Rolls"],
+    "logo": "/images/brands/neon-desert-logo.png",
+    "hero": "/images/brands/neon-desert-hero.jpg",
+    "sellSheets": []
+  },
+  {
+    "id": "bigfoot-botanicals",
+    "name": "Bigfoot Botanicals",
+    "tagline": "Wellness you can believe in",
+    "description": "DEMO BRAND — replace with your own. A fictional wellness brand with menuStatus set to \"coming-soon\", which shows the 'Menu soon' badge and banner.",
+    "categories": ["Wellness", "Edibles"],
+    "logo": "/images/brands/bigfoot-botanicals-logo.png",
+    "hero": "/images/brands/bigfoot-botanicals-hero.jpg",
+    "menuStatus": "coming-soon",
+    "sellSheets": []
+  }
+]
